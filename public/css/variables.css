@@ -1,0 +1,91 @@
+/* =========================================================
+   TaskFlow: Design tokens
+   Palette: "Obsidian & Champagne"
+   ========================================================= */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg: #faf8f4;
+  --surface: #ffffff;
+  --surface-2: #f3efe8;
+  --border: #e7e1d6;
+
+  /* Text */
+  --text: #14161c;
+  --text-muted: #6b6f7a;
+
+  /* Brand */
+  --primary: #1b2340;
+  --primary-hover: #262f52;
+  --on-primary: #faf8f4;
+  --accent: #b8893b;
+  --accent-soft: rgba(184, 137, 59, 0.14);
+
+  /* Sidebar (dark in both themes) */
+  --sidebar-bg: #0f1424;
+  --sidebar-border: rgba(255, 255, 255, 0.06);
+  --sidebar-text: #aeb4c7;
+  --sidebar-hover: rgba(255, 255, 255, 0.05);
+  --sidebar-active-bg: rgba(212, 175, 106, 0.12);
+  --sidebar-active-text: #d4af6a;
+
+  /* Status colors */
+  --success: #1f9d74;
+  --success-soft: rgba(31, 157, 116, 0.14);
+  --warning: #d9922b;
+  --warning-soft: rgba(217, 146, 43, 0.16);
+  --danger: #d64550;
+  --danger-soft: rgba(214, 69, 80, 0.14);
+  --info: #3b6fd4;
+  --info-soft: rgba(59, 111, 212, 0.14);
+  --neutral: #64748b;
+  --neutral-soft: rgba(100, 116, 139, 0.16);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(20, 22, 28, 0.06);
+  --shadow-md: 0 8px 24px rgba(20, 22, 28, 0.08);
+  --shadow-lg: 0 18px 48px rgba(20, 22, 28, 0.16);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Fonts */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Layout sizes */
+  --sidebar-w: 264px;
+  --topbar-h: 72px;
+
+  /* Motion */
+  --transition: 0.2s ease;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0b0e17;
+  --surface: #131826;
+  --surface-2: #1a2033;
+  --border: #262d44;
+
+  --text: #eceae4;
+  --text-muted: #9aa1b5;
+
+  --primary: #d4af6a;
+  --primary-hover: #e0be80;
+  --on-primary: #14161c;
+  --accent: #d4af6a;
+  --accent-soft: rgba(212, 175, 106, 0.14);
+
+  --sidebar-bg: #080b14;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.55);
+}

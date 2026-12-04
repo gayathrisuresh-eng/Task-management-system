@@ -1,0 +1,33 @@
+.error-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background:
+    radial-gradient(circle at 80% 0%, rgba(212, 175, 106, 0.22), transparent 45%),
+    var(--bg);
+}
+.error-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 3rem 2rem;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  box-shadow: var(--shadow-lg);
+}
+.error-card .brand-mark { margin: 0 auto 1.5rem; }
+.error-code {
+  font-family: var(--font-display);
+  font-size: 5rem;
+  font-weight: 700;
+  line-height: 1;
+  background: linear-gradient(135deg, #ecd39a, #b8893b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.error-card h1 { margin: 0.6rem 0 0.5rem; font-size: 1.7rem; }
+.error-msg { margin-bottom: 1.8rem; }
+.error-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; }
